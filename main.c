@@ -3,7 +3,11 @@
 int gcd(int a, int b)
 {
     /* TODO: 再帰呼び出しで最大公約数を返す */
-    return 0;
+    if (b == 0)
+    {
+        return a;
+    }
+    return gcd(b, a % b);
 }
 
 int main(void)
